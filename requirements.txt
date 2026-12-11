@@ -1,0 +1,3 @@
+# The example and the guards use only the standard library.
+# pytest is what runs the tests in tests/.
+pytest>=8.0
